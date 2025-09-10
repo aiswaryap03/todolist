@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>toDOList</title>
+    <script src="./index.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cookie&family=Dancing+Script:wght@400..700&family=Dynalight&family=Italianno&family=Libertinus+Mono&family=Manufacturing+Consent&family=Mea+Culpa&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Romanesco&family=Tinos:ital,wght@0,400;0,700;1,400;1,700&family=Winky+Sans:ital,wght@0,300..900;1,300..900&family=Xanh+Mono:ital@0;1&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+</head>
+
+<body class="bg-pink-300 min-h-screen">
+    <div class="flex min-h-screen">
+        <!-- Left: Centered Image -->
+        <div class="w-1/2 flex items-center justify-center">
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/018/245/125/small_2x/3d-illustration-writing-to-do-list-png.png"
+                class="h-[550px] object-contain" />
+        </div>
+        <!-- Right: To-Do List Content, left & top aligned -->
+        <div class="w-1/2 flex flex-col justify-start items-start pt-10 pl-8">
+            <h1 class="text-4xl font-bold mb-6">To-Do List</h1>
+
+            <form class="flex items-center w-130 px-0">
+                <label for="simple-search" class="sr-only">Search</label>
+                <div class="relative flex-grow">
+                    <div class="absolute inset-y-0 left-0 flex items-center pl-3 pointer-events-none">
+                        <img src="https://static.vecteezy.com/system/resources/previews/010/063/519/non_2x/todo-list-icon-notepad-with-completed-todo-list-3d-render-png.png"
+                            alt="" width="20px">
+                    </div>
+                    <input type="text" id="taskInput" placeholder="Search branch name..." required
+                        class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full pl-10 p-2.5" />
+                </div>
+                <button onclick="addTask()" type="button"
+                    class="p-2.5 ml-2 text-sm font-medium text-white bg-pink-300 rounded-lg">
+                    <img src="https://cdn-icons-png.flaticon.com/512/10980/10980591.png" width="30px" alt="">
+                    <span class="sr-only">Search</span>
+                </button>
+            </form>
+
+           <ul id="taskList">
+            
+           </ul>
+        </div>
+    </div>
+</body>
+
+
+
+
+</html>
